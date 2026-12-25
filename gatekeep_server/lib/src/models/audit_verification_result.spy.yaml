@@ -1,0 +1,9 @@
+### Result of verifying the SHA-256 hash chain across all audit entries.
+class: AuditVerificationResult
+fields:
+  valid: bool
+  totalEntries: int
+  brokenAtEntryId: int?
+  brokenReason: String?
+  latestHash: String?
+  verifiedAt: DateTime

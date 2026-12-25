@@ -1,0 +1,16 @@
+### Registered AI agent API key. Raw keys are never stored — only SHA-256 hashes.
+class: AgentKey
+table: agent_key
+fields:
+  agentName: String
+  keyPrefix: String
+  keyHash: String?, scope=serverOnly
+  createdAt: DateTime, default=now
+  lastUsedAt: DateTime?
+  isActive: bool, default=true
+indexes:
+  agent_key_hash_unique_idx:
+    fields: keyHash
+    unique: true
+  agent_key_name_idx:
+    fields: agentName

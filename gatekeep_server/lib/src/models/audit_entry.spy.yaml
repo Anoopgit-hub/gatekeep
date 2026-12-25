@@ -1,0 +1,16 @@
+### Append-only, hash-chained audit trail record (SHA-256 tamper-evident).
+class: AuditEntry
+table: audit_entry
+fields:
+  requestId: int
+  eventType: String
+  actor: String
+  detailJson: String
+  timestamp: DateTime, default=now
+  previousHash: String
+  entryHash: String
+indexes:
+  audit_entry_request_idx:
+    fields: requestId
+  audit_entry_timestamp_idx:
+    fields: timestamp

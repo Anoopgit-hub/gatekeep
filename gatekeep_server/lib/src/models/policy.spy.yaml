@@ -1,0 +1,21 @@
+### Security rule evaluated deterministically by the Gatekeep policy engine.
+class: Policy
+table: policy
+fields:
+  name: String
+  description: String, default=''
+  toolPattern: String
+  matchKeywords: String, default=''
+  amountThreshold: double?
+  decision: PolicyDecision
+  riskLevel: int, default=50
+  timeoutSeconds: int, default=45
+  priority: int, default=100
+  isEnabled: bool, default=true
+  createdAt: DateTime, default=now
+  updatedAt: DateTime, default=now
+indexes:
+  policy_priority_idx:
+    fields: priority
+  policy_enabled_idx:
+    fields: isEnabled

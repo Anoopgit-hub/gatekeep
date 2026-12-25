@@ -1,0 +1,30 @@
+services:
+  # Development services
+  postgres:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "8090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: gatekeep
+      POSTGRES_PASSWORD: "34m7UN-AhXzjWkJ0N5nvYVV87yqrIwt1"
+    volumes:
+      - gatekeep_data:/var/lib/postgresql/data
+
+
+  # Test services
+  postgres_test:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "9090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: gatekeep_test
+      POSTGRES_PASSWORD: "wtWPbBp1q4irMUaD3iddspYHdj9h_mos"
+    volumes:
+      - gatekeep_test_data:/var/lib/postgresql/data
+
+
+volumes:
+  gatekeep_data:
+  gatekeep_test_data:

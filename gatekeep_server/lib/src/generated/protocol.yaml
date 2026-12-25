@@ -1,0 +1,29 @@
+emailIdp:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+approval:
+  - watchRequests:
+  - listPending:
+  - listRequests:
+  - getStats:
+  - decide:
+  - listAudit:
+  - verifyAuditChain:
+  - listPolicies:
+  - savePolicy:
+  - deletePolicy:
+  - listAgentKeys:
+  - createAgentKey:
+  - setAgentKeyActive:
+  - getDemoAgentName:
+  - simulateAction:
+greeting:
+  - hello:

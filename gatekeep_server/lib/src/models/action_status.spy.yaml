@@ -1,0 +1,9 @@
+### Lifecycle status of an intercepted AI agent action request.
+enum: ActionStatus
+values:
+  - pending
+  - approved
+  - denied
+  - expired
+  - autoAllowed
+  - autoBlocked

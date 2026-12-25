@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Gatekeep Server (Apply Migrations)",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/gatekeep_server",
+      "program": "bin/main.dart",
+      "args": ["--apply-migrations"]
+    },
+    {
+      "name": "Gatekeep Flutter App (Chrome)",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/gatekeep_flutter",
+      "program": "lib/main.dart",
+      "deviceId": "chrome"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Gatekeep Fullstack (Server + Chrome)",
+      "configurations": [
+        "Gatekeep Server (Apply Migrations)",
+        "Gatekeep Flutter App (Chrome)"
+      ]
+    }
+  ]
+}

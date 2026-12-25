@@ -1,0 +1,24 @@
+### An AI agent tool call intercepted by Gatekeep.
+class: ActionRequest
+table: action_request
+fields:
+  agentName: String
+  toolName: String
+  payloadJson: String
+  humanSummary: String
+  matchedPolicyName: String?
+  riskScore: int, default=0
+  status: ActionStatus
+  createdAt: DateTime, default=now
+  expiresAt: DateTime?
+  decidedAt: DateTime?
+  decidedBy: String?
+  decisionReason: String?
+  isSimulated: bool, default=false
+indexes:
+  action_request_status_idx:
+    fields: status
+  action_request_agent_idx:
+    fields: agentName
+  action_request_created_idx:
+    fields: createdAt

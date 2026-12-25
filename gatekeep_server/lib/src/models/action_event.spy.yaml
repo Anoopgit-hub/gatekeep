@@ -1,0 +1,6 @@
+### Real-time event broadcast over Serverpod streams when an ActionRequest changes.
+class: ActionEvent
+fields:
+  eventType: String
+  request: ActionRequest
+  timestamp: DateTime

@@ -1,0 +1,6 @@
+### Decision returned by the Gatekeep policy engine for an incoming agent action.
+enum: PolicyDecision
+values:
+  - autoAllow
+  - requireApproval
+  - autoBlock

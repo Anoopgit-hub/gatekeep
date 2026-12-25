@@ -1,0 +1,8 @@
+### Returned once when a new AgentKey is created so the raw key can be copied.
+class: CreatedAgentKey
+fields:
+  id: int
+  agentName: String
+  keyPrefix: String
+  rawKey: String
+  createdAt: DateTime

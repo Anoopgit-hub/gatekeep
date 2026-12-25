@@ -1,0 +1,10 @@
+### Immediate response from triggering an action via the built-in Simulator.
+class: SimulationResult
+fields:
+  requestId: int
+  status: ActionStatus
+  humanSummary: String
+  riskScore: int
+  matchedPolicyName: String?
+  message: String
+  expiresAt: DateTime?

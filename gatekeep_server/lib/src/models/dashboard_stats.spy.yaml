@@ -1,0 +1,10 @@
+### Aggregated counts shown in the Gatekeep dashboard header.
+class: DashboardStats
+fields:
+  pending: int
+  approved: int
+  denied: int
+  expired: int
+  autoAllowed: int
+  autoBlocked: int
+  total: int

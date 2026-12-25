@@ -1,0 +1,5 @@
+### Serializable domain error thrown by Gatekeep endpoints.
+exception: GatekeepException
+fields:
+  code: String
+  message: String
