@@ -1,0 +1,11 @@
+# Keep standard local/dev artifacts out of Serverpod Cloud uploads
+.dart_tool/
+build/
+.serverpod/
+config/passwords.yaml
+config/firebase_service_account_key.json
+doc/api/
+
+# Force-include the compiled Flutter web app so FlutterRoute serves it live at /
+!web/app/
+!web/app/**
